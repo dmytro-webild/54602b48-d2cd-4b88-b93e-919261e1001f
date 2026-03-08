@@ -55,7 +55,7 @@ export default function HomePage() {
       borderRadius="rounded"
       contentWidth="medium"
       sizing="largeSmallSizeMediumTitles"
-      background="floatingGradient"
+      background="circleGradient"
       cardStyle="outline"
       primaryButtonStyle="radial-glow"
       secondaryButtonStyle="radial-glow"
@@ -74,7 +74,7 @@ export default function HomePage() {
         <HeroBillboard
           title="Reliable Concrete Pumping in Riverside"
           description="Fast, professional concrete pumping and concrete services available 24/7 for contractors and homeowners across the Inland Empire. Family-owned, trusted equipment, competitive pricing."
-          background={{ variant: "floatingGradient" }}
+          background={{ variant: "sparkles-gradient" }}
           tag="24 Hour Service"
           tagIcon={Clock}
           buttons={[
