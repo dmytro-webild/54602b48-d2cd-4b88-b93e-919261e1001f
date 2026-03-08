@@ -59,7 +59,7 @@ export default function HomePage() {
       description:
         "Professional concrete pumping for foundations, slabs, and complex pours. Faster delivery to hard-to-reach areas with efficient crew coordination.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/industrial-crane-boom-cable-system-detail_632498-60855.jpg",
+        "http://img.b2bpic.net/free-photo/industrial-crane-boom-cable-system-detail_632498-60855.jpg?_wi=1",
       imageAlt: "Professional concrete pumping equipment",
       buttonIcon: ArrowRight,
       buttonHref: "/services",
@@ -69,7 +69,7 @@ export default function HomePage() {
       description:
         "Expert residential and commercial driveway concrete installation. Clean, professional finishes built to last with proper grading and drainage.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/stepping-stone-garden-path_1252-1028.jpg",
+        "http://img.b2bpic.net/free-photo/stepping-stone-garden-path_1252-1028.jpg?_wi=1",
       imageAlt: "Finished residential concrete driveway",
       buttonIcon: ArrowRight,
       buttonHref: "/services",
@@ -79,7 +79,7 @@ export default function HomePage() {
       description:
         "Precision concrete foundation pouring for residential and commercial projects. Engineered solutions for reliable structural support.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/construction-tall-concrete-pylon-bridge-using-tower-crane_1112-1141.jpg",
+        "http://img.b2bpic.net/free-photo/construction-tall-concrete-pylon-bridge-using-tower-crane_1112-1141.jpg?_wi=1",
       imageAlt: "Concrete foundation construction",
       buttonIcon: ArrowRight,
       buttonHref: "/services",
@@ -89,7 +89,7 @@ export default function HomePage() {
       description:
         "Professional concrete demolition and removal services. Clean job sites and responsible disposal of concrete debris.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/dirty-dumped-objects-arrangement_23-2148996944.jpg",
+        "http://img.b2bpic.net/free-photo/dirty-dumped-objects-arrangement_23-2148996944.jpg?_wi=1",
       imageAlt: "Concrete demolition equipment",
       buttonIcon: ArrowRight,
       buttonHref: "/services",
@@ -99,7 +99,7 @@ export default function HomePage() {
       description:
         "Complete concrete installation services for patios, slabs, and custom projects. Quality workmanship with attention to detail.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/industrial-crane-boom-cable-system-detail_632498-60855.jpg",
+        "http://img.b2bpic.net/free-photo/industrial-crane-boom-cable-system-detail_632498-60855.jpg?_wi=2",
       imageAlt: "Concrete installation project",
       buttonIcon: ArrowRight,
       buttonHref: "/services",
@@ -109,7 +109,7 @@ export default function HomePage() {
       description:
         "Large-scale commercial concrete work. We handle multi-day pours and complex projects with professional crews and advanced equipment.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/construction-tall-concrete-pylon-bridge-using-tower-crane_1112-1141.jpg",
+        "http://img.b2bpic.net/free-photo/construction-tall-concrete-pylon-bridge-using-tower-crane_1112-1141.jpg?_wi=2",
       imageAlt: "Commercial concrete project",
       buttonIcon: ArrowRight,
       buttonHref: "/services",
@@ -125,7 +125,7 @@ export default function HomePage() {
         "Great company they helped with demo and concrete installation. Very knowledgeable and professional. Would recommend to anyone looking for concrete work.",
       rating: 5,
       imageSrc:
-        "http://img.b2bpic.net/free-photo/high-angle-buisness-man_23-2148479585.jpg",
+        "http://img.b2bpic.net/free-photo/high-angle-buisness-man_23-2148479585.jpg?_wi=1",
       imageAlt: "John Martinez",
     },
     {
@@ -136,7 +136,7 @@ export default function HomePage() {
         "Did great work on my family's driveways. Fast scheduling and professional crew. Competitive pricing and reliable service every time.",
       rating: 5,
       imageSrc:
-        "http://img.b2bpic.net/free-photo/portrait-smiling-construction-worker_329181-3733.jpg",
+        "http://img.b2bpic.net/free-photo/portrait-smiling-construction-worker_329181-3733.jpg?_wi=1",
       imageAlt: "Sarah Thompson",
     },
     {
@@ -147,7 +147,7 @@ export default function HomePage() {
         "Badass company, if you ever need concrete work come to the man great dude and family owned. They showed up when they said they would and did excellent work.",
       rating: 5,
       imageSrc:
-        "http://img.b2bpic.net/free-photo/portrait-handsome-businessman-wearing-glasses_329181-677.jpg",
+        "http://img.b2bpic.net/free-photo/portrait-handsome-businessman-wearing-glasses_329181-677.jpg?_wi=1",
       imageAlt: "Mike Rodriguez",
     },
     {
@@ -158,7 +158,7 @@ export default function HomePage() {
         "Professional, reliable, and affordable. They handled our commercial foundation pour flawlessly. Best concrete contractors in Riverside County.",
       rating: 5,
       imageSrc:
-        "http://img.b2bpic.net/free-photo/male-worker-with-arms-crossed-standing-factory_107420-96042.jpg",
+        "http://img.b2bpic.net/free-photo/male-worker-with-arms-crossed-standing-factory_107420-96042.jpg?_wi=1",
       imageAlt: "Lisa Chen",
     },
   ];

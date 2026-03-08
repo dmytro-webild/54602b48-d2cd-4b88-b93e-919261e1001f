@@ -65,7 +65,7 @@ export default function ServicesPage() {
       description:
         "Expert residential and commercial driveway concrete installation. Clean, professional finishes built to last with proper grading and drainage. Our team ensures proper slope, finishing, and curing for a beautiful driveway.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/stepping-stone-garden-path_1252-1028.jpg",
+        "http://img.b2bpic.net/free-photo/stepping-stone-garden-path_1252-1028.jpg?_wi=2",
       imageAlt: "Finished residential concrete driveway",
       buttonIcon: ArrowRight,
       buttonHref: "/contact",
@@ -75,7 +75,7 @@ export default function ServicesPage() {
       description:
         "Precision concrete foundation pouring for residential and commercial projects. Engineered solutions for reliable structural support. We work with architects and engineers to ensure code compliance and longevity.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/construction-tall-concrete-pylon-bridge-using-tower-crane_1112-1141.jpg",
+        "http://img.b2bpic.net/free-photo/construction-tall-concrete-pylon-bridge-using-tower-crane_1112-1141.jpg?_wi=3",
       imageAlt: "Concrete foundation construction",
       buttonIcon: ArrowRight,
       buttonHref: "/contact",
@@ -85,7 +85,7 @@ export default function ServicesPage() {
       description:
         "Professional concrete demolition and removal services. Clean job sites and responsible disposal of concrete debris. We handle safe, efficient removal while protecting surrounding structures.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/dirty-dumped-objects-arrangement_23-2148996944.jpg",
+        "http://img.b2bpic.net/free-photo/dirty-dumped-objects-arrangement_23-2148996944.jpg?_wi=2",
       imageAlt: "Concrete demolition equipment",
       buttonIcon: ArrowRight,
       buttonHref: "/contact",
@@ -95,7 +95,7 @@ export default function ServicesPage() {
       description:
         "Complete concrete installation services for patios, slabs, and custom projects. Quality workmanship with attention to detail. From site prep to finishing, we deliver outstanding results.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/industrial-crane-boom-cable-system-detail_632498-60855.jpg",
+        "http://img.b2bpic.net/free-photo/industrial-crane-boom-cable-system-detail_632498-60855.jpg?_wi=3",
       imageAlt: "Concrete installation project",
       buttonIcon: ArrowRight,
       buttonHref: "/contact",
@@ -105,7 +105,7 @@ export default function ServicesPage() {
       description:
         "Large-scale commercial concrete work. We handle multi-day pours and complex projects with professional crews and advanced equipment. Our experience spans warehouses, parking lots, and industrial facilities.",
       imageSrc:
-        "http://img.b2bpic.net/free-photo/construction-tall-concrete-pylon-bridge-using-tower-crane_1112-1141.jpg",
+        "http://img.b2bpic.net/free-photo/construction-tall-concrete-pylon-bridge-using-tower-crane_1112-1141.jpg?_wi=4",
       imageAlt: "Commercial concrete project",
       buttonIcon: ArrowRight,
       buttonHref: "/contact",
